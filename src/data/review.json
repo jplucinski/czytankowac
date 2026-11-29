@@ -1,10 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Potwierdzono limit 5,77 zł/l dla PB95 i 7,15 zł/l dla diesla, ale nie zweryfikowano średnich detalicznych ani zmiany hurtu diesla o 86 zł/m³.",
-    "Horyzont 7 dni wykracza poza potwierdzony limit obowiązujący 28–30 listopada 2026 r.",
-    "Pewność 0,82/0,80 jest słabo uzasadniona."
+    "Prognoza 7-dniowa opiera się głównie na sygnale krótkoterminowym; wysoka pewność 0,81–0,84 jest słabo uzasadniona.",
+    "Dla diesla dostępny sygnał wskazuje ostatnio wzrost limitu, nie stabilność."
   ],
-  "summary": "Sygnał wspiera stabilną PB95 i ryzyko wzrostu diesla, lecz dowody są ograniczone.",
-  "reviewedAt": "2026-11-28T14:24:52.448Z"
+  "summary": "PASS: kierunek stabilny jest możliwy, ale diesel i wysoka pewność są słabo potwierdzone.",
+  "reviewedAt": "2026-11-29T14:27:21.297Z"
 }
