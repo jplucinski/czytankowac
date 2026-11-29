@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28T14:23:57.543Z",
+  "asOf": "2026-11-29T14:26:24.112Z",
   "market": "PL",
   "horizonDays": 7,
   "fuels": [
@@ -7,37 +7,42 @@
       "fuel": "PB95",
       "direction": "STABLE",
       "recommendation": "NORMAL",
-      "confidence": 0.82,
-      "summary": "Detaliczna PB95 spadła do 5,75 zł/l, a hurt Orlenu wzrósł; limit 5,77 zł/l ogranicza możliwe podwyżki."
+      "confidence": 0.84,
+      "summary": "Cena detaliczna spadła tygodniowo, lecz limit i średnia rynkowa są stabilne; w 7 dni oczekiwane są małe zmiany."
     },
     {
       "fuel": "DIESEL",
-      "direction": "UP",
-      "recommendation": "FILL_UP",
-      "confidence": 0.8,
-      "summary": "Diesel kosztuje średnio 7,13 zł/l, lecz hurt wzrósł o 86 zł/m³; większe ryzyko podwyżek przemawia za tankowaniem."
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.81,
+      "summary": "Diesel lekko potaniał w skali tygodnia, a limit pozostaje stały; brak wyraźnego powodu, by tankować wcześniej."
     }
   ],
   "sources": [
     {
-      "title": "Hurtowe ceny paliw ORLEN — ceny obowiązujące od 28.11.2026",
-      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
-      "accessedAt": "2026-11-28T14:23:57.543Z"
-    },
-    {
-      "title": "Ceny paliw dziś — średnie ceny detaliczne w Polsce",
-      "url": "https://zapaliwo.pl/",
-      "accessedAt": "2026-11-28T14:23:57.543Z"
-    },
-    {
-      "title": "Maksymalna cena detaliczna paliw 28–30 listopada 2026",
+      "title": "Maksymalna cena detaliczna paliw 28–30 listopada 2026 – Ministerstwo Energii",
       "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-w-dniach-28-30-listopada-2026-r",
-      "accessedAt": "2026-11-28T14:23:57.543Z"
+      "accessedAt": "2026-11-29T14:26:24.112Z"
     },
     {
-      "title": "Kurs euro NBP z 27.11.2026",
-      "url": "https://danepubliczne.com/kursy-walut/eur/2026-11",
-      "accessedAt": "2026-11-28T14:23:57.543Z"
+      "title": "Ceny paliw w Polsce dziś – BenzynaMAPA",
+      "url": "https://benzynamapa.pl/",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
+    },
+    {
+      "title": "Ceny paliw dziś – Zapaliwo.pl",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
+    },
+    {
+      "title": "Kursy walut – tabela A NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
+    },
+    {
+      "title": "Ceny paliw na jutro i dziś – Monitor Paliw",
+      "url": "https://monitorpaliw.pl/",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
     }
   ]
 }
