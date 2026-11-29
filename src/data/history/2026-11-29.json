@@ -1,0 +1,48 @@
+{
+  "asOf": "2026-11-29T14:26:24.112Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.84,
+      "summary": "Cena detaliczna spadła tygodniowo, lecz limit i średnia rynkowa są stabilne; w 7 dni oczekiwane są małe zmiany."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.81,
+      "summary": "Diesel lekko potaniał w skali tygodnia, a limit pozostaje stały; brak wyraźnego powodu, by tankować wcześniej."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maksymalna cena detaliczna paliw 28–30 listopada 2026 – Ministerstwo Energii",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-w-dniach-28-30-listopada-2026-r",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
+    },
+    {
+      "title": "Ceny paliw w Polsce dziś – BenzynaMAPA",
+      "url": "https://benzynamapa.pl/",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
+    },
+    {
+      "title": "Ceny paliw dziś – Zapaliwo.pl",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
+    },
+    {
+      "title": "Kursy walut – tabela A NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
+    },
+    {
+      "title": "Ceny paliw na jutro i dziś – Monitor Paliw",
+      "url": "https://monitorpaliw.pl/",
+      "accessedAt": "2026-11-29T14:26:24.112Z"
+    }
+  ]
+}
