@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T14:26:24.112Z",
+  "asOf": "2026-12-02T00:05:18.423Z",
   "market": "PL",
   "horizonDays": 7,
   "fuels": [
@@ -7,42 +7,37 @@
       "fuel": "PB95",
       "direction": "STABLE",
       "recommendation": "NORMAL",
-      "confidence": 0.84,
-      "summary": "Cena detaliczna spadła tygodniowo, lecz limit i średnia rynkowa są stabilne; w 7 dni oczekiwane są małe zmiany."
+      "confidence": 0.79,
+      "summary": "Detal spada, lecz hurt Pb95 wzrósł; w najbliższym tygodniu bardziej prawdopodobna jest stabilizacja niż wyraźna zmiana."
     },
     {
       "fuel": "DIESEL",
       "direction": "STABLE",
       "recommendation": "NORMAL",
-      "confidence": 0.81,
-      "summary": "Diesel lekko potaniał w skali tygodnia, a limit pozostaje stały; brak wyraźnego powodu, by tankować wcześniej."
+      "confidence": 0.77,
+      "summary": "Diesel tanieje na stacjach, ale hurt pozostaje wysoki; w ciągu tygodnia oczekiwane są niewielkie wahania bez wyraźnego kierunku."
     }
   ],
   "sources": [
     {
-      "title": "Maksymalna cena detaliczna paliw 28–30 listopada 2026 – Ministerstwo Energii",
-      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-w-dniach-28-30-listopada-2026-r",
-      "accessedAt": "2026-11-29T14:26:24.112Z"
+      "title": "Hurtowe ceny paliw ORLEN — obowiązujące od 1 grudnia 2026",
+      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
+      "accessedAt": "2026-12-02T00:05:18.423Z"
     },
     {
-      "title": "Ceny paliw w Polsce dziś – BenzynaMAPA",
-      "url": "https://benzynamapa.pl/",
-      "accessedAt": "2026-11-29T14:26:24.112Z"
-    },
-    {
-      "title": "Ceny paliw dziś – Zapaliwo.pl",
-      "url": "https://zapaliwo.pl/",
-      "accessedAt": "2026-11-29T14:26:24.112Z"
-    },
-    {
-      "title": "Kursy walut – tabela A NBP",
+      "title": "Kursy walut NBP — tabela A z 1 grudnia 2026",
       "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
-      "accessedAt": "2026-11-29T14:26:24.112Z"
+      "accessedAt": "2026-12-02T00:05:18.423Z"
     },
     {
-      "title": "Ceny paliw na jutro i dziś – Monitor Paliw",
-      "url": "https://monitorpaliw.pl/",
-      "accessedAt": "2026-11-29T14:26:24.112Z"
+      "title": "Aktualne średnie ceny paliw w Polsce — 1 grudnia 2026",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-02T00:05:18.423Z"
+    },
+    {
+      "title": "Ceny detaliczne i hurtowe ORLEN — odczyt 30 listopada 2026",
+      "url": "https://cenapaliwa.pl/",
+      "accessedAt": "2026-12-02T00:05:18.423Z"
     }
   ]
 }

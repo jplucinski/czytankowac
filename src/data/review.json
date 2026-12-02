@@ -1,9 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Prognoza 7-dniowa opiera się głównie na sygnale krótkoterminowym; wysoka pewność 0,81–0,84 jest słabo uzasadniona.",
-    "Dla diesla dostępny sygnał wskazuje ostatnio wzrost limitu, nie stabilność."
+    "Brak bezpośredniego potwierdzenia spadku detalu; sygnał detaliczny jest częściowo rozbieżny między źródłami.",
+    "Confidence 0,79/0,77 jest wysoka jak na słabą prognozę 7-dniową."
   ],
-  "summary": "PASS: kierunek stabilny jest możliwy, ale diesel i wysoka pewność są słabo potwierdzone.",
-  "reviewedAt": "2026-11-29T14:27:21.297Z"
+  "summary": "Sygnały hurtowe są mieszane, więc stabilizacja obu paliw jest możliwa, lecz pewność jest zawyżona.",
+  "reviewedAt": "2026-12-02T00:06:22.659Z"
 }
