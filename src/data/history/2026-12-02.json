@@ -1,0 +1,43 @@
+{
+  "asOf": "2026-12-02T00:05:18.423Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.79,
+      "summary": "Detal spada, lecz hurt Pb95 wzrósł; w najbliższym tygodniu bardziej prawdopodobna jest stabilizacja niż wyraźna zmiana."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.77,
+      "summary": "Diesel tanieje na stacjach, ale hurt pozostaje wysoki; w ciągu tygodnia oczekiwane są niewielkie wahania bez wyraźnego kierunku."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hurtowe ceny paliw ORLEN — obowiązujące od 1 grudnia 2026",
+      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
+      "accessedAt": "2026-12-02T00:05:18.423Z"
+    },
+    {
+      "title": "Kursy walut NBP — tabela A z 1 grudnia 2026",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-12-02T00:05:18.423Z"
+    },
+    {
+      "title": "Aktualne średnie ceny paliw w Polsce — 1 grudnia 2026",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-02T00:05:18.423Z"
+    },
+    {
+      "title": "Ceny detaliczne i hurtowe ORLEN — odczyt 30 listopada 2026",
+      "url": "https://cenapaliwa.pl/",
+      "accessedAt": "2026-12-02T00:05:18.423Z"
+    }
+  ]
+}
