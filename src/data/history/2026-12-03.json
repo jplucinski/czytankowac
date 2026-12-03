@@ -1,0 +1,48 @@
+{
+  "asOf": "2026-12-03T05:23:37.943Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "UP",
+      "recommendation": "FILL_UP",
+      "confidence": 0.79,
+      "summary": "Hurt PB95 wzrosła o 12,5 gr w pięć dni, więc ceny na stacjach mogą jeszcze lekko wzrosnąć."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "UP",
+      "recommendation": "FILL_UP",
+      "confidence": 0.77,
+      "summary": "Hurt diesla wzrosła o 12,4 gr w pięć dni, a ceny detaliczne pozostają pod presją wzrostową."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hurtowe ceny paliw ORLEN i UNIMOT",
+      "url": "https://cenapaliwa.pl/hurt/",
+      "accessedAt": "2026-12-03T05:23:37.943Z"
+    },
+    {
+      "title": "Hurtowe ceny paliw ORLEN",
+      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
+      "accessedAt": "2026-12-03T05:23:37.943Z"
+    },
+    {
+      "title": "Ceny detaliczne paliw w Polsce",
+      "url": "https://www.e-petrol.pl/notowania/rynek-krajowy/ceny-stacje-paliw",
+      "accessedAt": "2026-12-03T05:23:37.943Z"
+    },
+    {
+      "title": "Ceny paliw dziś — zapaliwo.pl",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-03T05:23:37.943Z"
+    },
+    {
+      "title": "Ceny paliw na monitorowanych stacjach",
+      "url": "https://cenapaliwa.pl/",
+      "accessedAt": "2026-12-03T05:23:37.943Z"
+    }
+  ]
+}

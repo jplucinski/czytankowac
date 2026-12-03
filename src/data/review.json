@@ -1,9 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Brak bezpośredniego potwierdzenia spadku detalu; sygnał detaliczny jest częściowo rozbieżny między źródłami.",
-    "Confidence 0,79/0,77 jest wysoka jak na słabą prognozę 7-dniową."
+    "Brak pełnej weryfikacji 7-dniowej; sygnał opiera się głównie na krótkim trendzie hurtowym.",
+    "Rekomendacja FILL_UP jest słabiej uzasadniona niż sam kierunek wzrostowy."
   ],
-  "summary": "Sygnały hurtowe są mieszane, więc stabilizacja obu paliw jest możliwa, lecz pewność jest zawyżona.",
-  "reviewedAt": "2026-12-02T00:06:22.659Z"
+  "summary": "Trend wzrostowy obu paliw ma publiczne potwierdzenie, lecz 7-dniowa pewność jest ograniczona.",
+  "reviewedAt": "2026-12-03T05:24:56.495Z"
 }
