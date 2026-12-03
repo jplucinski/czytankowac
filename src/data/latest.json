@@ -1,43 +1,48 @@
 {
-  "asOf": "2026-12-02T00:05:18.423Z",
+  "asOf": "2026-12-03T05:23:37.943Z",
   "market": "PL",
   "horizonDays": 7,
   "fuels": [
     {
       "fuel": "PB95",
-      "direction": "STABLE",
-      "recommendation": "NORMAL",
+      "direction": "UP",
+      "recommendation": "FILL_UP",
       "confidence": 0.79,
-      "summary": "Detal spada, lecz hurt Pb95 wzrósł; w najbliższym tygodniu bardziej prawdopodobna jest stabilizacja niż wyraźna zmiana."
+      "summary": "Hurt PB95 wzrosła o 12,5 gr w pięć dni, więc ceny na stacjach mogą jeszcze lekko wzrosnąć."
     },
     {
       "fuel": "DIESEL",
-      "direction": "STABLE",
-      "recommendation": "NORMAL",
+      "direction": "UP",
+      "recommendation": "FILL_UP",
       "confidence": 0.77,
-      "summary": "Diesel tanieje na stacjach, ale hurt pozostaje wysoki; w ciągu tygodnia oczekiwane są niewielkie wahania bez wyraźnego kierunku."
+      "summary": "Hurt diesla wzrosła o 12,4 gr w pięć dni, a ceny detaliczne pozostają pod presją wzrostową."
     }
   ],
   "sources": [
     {
-      "title": "Hurtowe ceny paliw ORLEN — obowiązujące od 1 grudnia 2026",
+      "title": "Hurtowe ceny paliw ORLEN i UNIMOT",
+      "url": "https://cenapaliwa.pl/hurt/",
+      "accessedAt": "2026-12-03T05:23:37.943Z"
+    },
+    {
+      "title": "Hurtowe ceny paliw ORLEN",
       "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
-      "accessedAt": "2026-12-02T00:05:18.423Z"
+      "accessedAt": "2026-12-03T05:23:37.943Z"
     },
     {
-      "title": "Kursy walut NBP — tabela A z 1 grudnia 2026",
-      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
-      "accessedAt": "2026-12-02T00:05:18.423Z"
+      "title": "Ceny detaliczne paliw w Polsce",
+      "url": "https://www.e-petrol.pl/notowania/rynek-krajowy/ceny-stacje-paliw",
+      "accessedAt": "2026-12-03T05:23:37.943Z"
     },
     {
-      "title": "Aktualne średnie ceny paliw w Polsce — 1 grudnia 2026",
+      "title": "Ceny paliw dziś — zapaliwo.pl",
       "url": "https://zapaliwo.pl/",
-      "accessedAt": "2026-12-02T00:05:18.423Z"
+      "accessedAt": "2026-12-03T05:23:37.943Z"
     },
     {
-      "title": "Ceny detaliczne i hurtowe ORLEN — odczyt 30 listopada 2026",
+      "title": "Ceny paliw na monitorowanych stacjach",
       "url": "https://cenapaliwa.pl/",
-      "accessedAt": "2026-12-02T00:05:18.423Z"
+      "accessedAt": "2026-12-03T05:23:37.943Z"
     }
   ]
 }
