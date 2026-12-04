@@ -1,0 +1,43 @@
+{
+  "asOf": "2026-12-04T06:09:54.413Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "UP",
+      "recommendation": "FILL_UP",
+      "confidence": 0.82,
+      "summary": "Hurtowa PB95 wzrosła trzeci dzień z rzędu, a limit detaliczny podniesiono do 5,99 zł/l; możliwe dalsze podwyżki."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.79,
+      "summary": "Diesel w hurcie lekko spadł, a cena detaliczna obniżyła się do 7,04 zł/l; w najbliższym tygodniu przeważa stabilizacja."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ceny hurtowe paliw — ORLEN, Anwim, BP, Unimot, Aramco",
+      "url": "https://monitorpaliw.pl/ceny-hurtowe/",
+      "accessedAt": "2026-12-04T06:09:54.413Z"
+    },
+    {
+      "title": "Maksymalna cena detaliczna paliw obowiązująca 4 grudnia 2026 r.",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-4-grudnia-2026-r",
+      "accessedAt": "2026-12-04T06:09:54.413Z"
+    },
+    {
+      "title": "Aktualne ceny paliw w Polsce — 4 grudnia 2026",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-04T06:09:54.413Z"
+    },
+    {
+      "title": "Hurtowe ceny paliw — porównanie dostawców",
+      "url": "https://ceo.com.pl/hurtowe-ceny-paliw",
+      "accessedAt": "2026-12-04T06:09:54.413Z"
+    }
+  ]
+}

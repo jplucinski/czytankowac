@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T05:23:37.943Z",
+  "asOf": "2026-12-04T06:09:54.413Z",
   "market": "PL",
   "horizonDays": 7,
   "fuels": [
@@ -7,42 +7,37 @@
       "fuel": "PB95",
       "direction": "UP",
       "recommendation": "FILL_UP",
-      "confidence": 0.79,
-      "summary": "Hurt PB95 wzrosła o 12,5 gr w pięć dni, więc ceny na stacjach mogą jeszcze lekko wzrosnąć."
+      "confidence": 0.82,
+      "summary": "Hurtowa PB95 wzrosła trzeci dzień z rzędu, a limit detaliczny podniesiono do 5,99 zł/l; możliwe dalsze podwyżki."
     },
     {
       "fuel": "DIESEL",
-      "direction": "UP",
-      "recommendation": "FILL_UP",
-      "confidence": 0.77,
-      "summary": "Hurt diesla wzrosła o 12,4 gr w pięć dni, a ceny detaliczne pozostają pod presją wzrostową."
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.79,
+      "summary": "Diesel w hurcie lekko spadł, a cena detaliczna obniżyła się do 7,04 zł/l; w najbliższym tygodniu przeważa stabilizacja."
     }
   ],
   "sources": [
     {
-      "title": "Hurtowe ceny paliw ORLEN i UNIMOT",
-      "url": "https://cenapaliwa.pl/hurt/",
-      "accessedAt": "2026-12-03T05:23:37.943Z"
+      "title": "Ceny hurtowe paliw — ORLEN, Anwim, BP, Unimot, Aramco",
+      "url": "https://monitorpaliw.pl/ceny-hurtowe/",
+      "accessedAt": "2026-12-04T06:09:54.413Z"
     },
     {
-      "title": "Hurtowe ceny paliw ORLEN",
-      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
-      "accessedAt": "2026-12-03T05:23:37.943Z"
+      "title": "Maksymalna cena detaliczna paliw obowiązująca 4 grudnia 2026 r.",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-4-grudnia-2026-r",
+      "accessedAt": "2026-12-04T06:09:54.413Z"
     },
     {
-      "title": "Ceny detaliczne paliw w Polsce",
-      "url": "https://www.e-petrol.pl/notowania/rynek-krajowy/ceny-stacje-paliw",
-      "accessedAt": "2026-12-03T05:23:37.943Z"
-    },
-    {
-      "title": "Ceny paliw dziś — zapaliwo.pl",
+      "title": "Aktualne ceny paliw w Polsce — 4 grudnia 2026",
       "url": "https://zapaliwo.pl/",
-      "accessedAt": "2026-12-03T05:23:37.943Z"
+      "accessedAt": "2026-12-04T06:09:54.413Z"
     },
     {
-      "title": "Ceny paliw na monitorowanych stacjach",
-      "url": "https://cenapaliwa.pl/",
-      "accessedAt": "2026-12-03T05:23:37.943Z"
+      "title": "Hurtowe ceny paliw — porównanie dostawców",
+      "url": "https://ceo.com.pl/hurtowe-ceny-paliw",
+      "accessedAt": "2026-12-04T06:09:54.413Z"
     }
   ]
 }
