@@ -1,9 +1,10 @@
 {
   "decision": "PASS",
   "issues": [
-    "Brak pełnej weryfikacji 7-dniowej; sygnał opiera się głównie na krótkim trendzie hurtowym.",
-    "Rekomendacja FILL_UP jest słabiej uzasadniona niż sam kierunek wzrostowy."
+    "Dla PB95 sygnał wzrostowy jest słaby: prognoza wskazuje przedział, nie jednoznaczny wzrost.",
+    "Dla DIESEL dostępne sygnały sugerują możliwe spadki, więc „stabilnie” jest niejednoznaczne.",
+    "Pewność 0,83 i 0,79 wydaje się zawyżona przy horyzoncie 7 dni."
   ],
-  "summary": "Trend wzrostowy obu paliw ma publiczne potwierdzenie, lecz 7-dniowa pewność jest ograniczona.",
-  "reviewedAt": "2026-12-03T05:24:56.495Z"
+  "summary": "Prognoza jest zasadniczo zgodna z zakresem e-petrol, ale kierunki i pewność są zbyt stanowcze.",
+  "reviewedAt": "2026-12-05T14:36:33.300Z"
 }
