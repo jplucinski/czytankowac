@@ -1,10 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Dla PB95 sygnał wzrostowy jest słaby: prognoza wskazuje przedział, nie jednoznaczny wzrost.",
-    "Dla DIESEL dostępne sygnały sugerują możliwe spadki, więc „stabilnie” jest niejednoznaczne.",
-    "Pewność 0,83 i 0,79 wydaje się zawyżona przy horyzoncie 7 dni."
+    "Sygnał hurtowy dla PB95 jest mieszany, więc stabilizacja ma ograniczoną pewność.",
+    "Nie potwierdzono niezależnie wszystkich podanych źródeł ani dokładnej zmiany detalicznej diesla."
   ],
-  "summary": "Prognoza jest zasadniczo zgodna z zakresem e-petrol, ale kierunki i pewność są zbyt stanowcze.",
-  "reviewedAt": "2026-12-05T14:36:33.300Z"
+  "summary": "Prognoza zgodna z publicznym sygnałem: PB95 stabilnie, diesel lekko w dół.",
+  "reviewedAt": "2026-12-06T14:35:54.231Z"
 }
