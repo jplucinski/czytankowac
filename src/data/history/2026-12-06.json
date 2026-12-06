@@ -1,0 +1,48 @@
+{
+  "asOf": "2026-12-06T14:34:56.638Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.78,
+      "summary": "Cena detaliczna wzrosła, ale ropa i benzyna hurtowa ostatnio taniały; w 7 dni bardziej prawdopodobna jest stabilizacja niż dalszy skok."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.81,
+      "summary": "Diesel detaliczny spadł o 13 gr, a notowania hurtowe także zniżkują; możliwy jest dalszy niewielki spadek w ciągu tygodnia."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hurtowe ceny paliw ORLEN",
+      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
+      "accessedAt": "2026-12-06T14:34:56.638Z"
+    },
+    {
+      "title": "Kursy walut — tabela A NBP, 4 grudnia 2026",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-12-06T14:34:56.638Z"
+    },
+    {
+      "title": "Ceny paliw dziś — zapaliwo.pl",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-06T14:34:56.638Z"
+    },
+    {
+      "title": "Maksymalna cena detaliczna paliw — Ministerstwo Energii",
+      "url": "https://dziennikustaw.gov.pl/M2026000120001.pdf",
+      "accessedAt": "2026-12-06T14:34:56.638Z"
+    },
+    {
+      "title": "Rynek paliw: benzyna stabilna, diesel może tanieć — Reflex",
+      "url": "https://isbiznes.pl/2026/12/04/reflex-ceny-benzyny-powinny-byc-stabilne-diesel-i-autogaz-moga-taniec/",
+      "accessedAt": "2026-12-06T14:34:56.638Z"
+    }
+  ]
+}
