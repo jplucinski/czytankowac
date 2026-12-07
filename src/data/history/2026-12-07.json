@@ -1,0 +1,48 @@
+{
+  "asOf": "2026-12-07T17:21:27.700Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "UP",
+      "recommendation": "FILL_UP",
+      "confidence": 0.8,
+      "summary": "Hurt Pb95 wzrósł, ceny detaliczne rosną, a limit od 8 grudnia zwiększa się o 1 gr; możliwy dalszy mały wzrost."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "UP",
+      "recommendation": "FILL_UP",
+      "confidence": 0.76,
+      "summary": "Diesel potaniał tydzień do tygodnia, lecz hurt lekko wzrósł i limit od 8 grudnia zwiększa się o 1 gr; możliwe odbicie."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ceny paliw dziś — benzyna, diesel, LPG",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
+    },
+    {
+      "title": "Ceny paliw dzisiaj — hurt ORLEN i detal",
+      "url": "https://cenapaliwa.pl/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
+    },
+    {
+      "title": "Ceny paliw na jutro i dziś — maksymalne CPN",
+      "url": "https://monitorpaliw.pl/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
+    },
+    {
+      "title": "Maksymalna cena detaliczna paliw 5–7 grudnia 2026",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-w-dniach-5-7-grudnia-2026-r/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
+    },
+    {
+      "title": "Archiwum kursów średnich — tabela A NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/archiwum-kursow-srednich-tabela-a/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
+    }
+  ]
+}
