@@ -1,9 +1,10 @@
 {
   "decision": "PASS",
   "issues": [
-    "Sygnał hurtowy dla PB95 jest mieszany, więc stabilizacja ma ograniczoną pewność.",
-    "Nie potwierdzono niezależnie wszystkich podanych źródeł ani dokładnej zmiany detalicznej diesla."
+    "Sygnał dla diesla jest mieszany: spadek tygodniowy kontra wzrost hurtu.",
+    "Wzrost limitu o 1 gr wspiera tylko bardzo mały ruch w górę.",
+    "Brak mocnego potwierdzenia dla 7 dni; pewność 0,8/0,76 wydaje się wysoka."
   ],
-  "summary": "Prognoza zgodna z publicznym sygnałem: PB95 stabilnie, diesel lekko w dół.",
-  "reviewedAt": "2026-12-06T14:35:54.231Z"
+  "summary": "Obie prognozy są możliwe, ale sygnał wzrostowy jest słaby i krótkoterminowy.",
+  "reviewedAt": "2026-12-07T17:22:22.379Z"
 }
