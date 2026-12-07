@@ -1,48 +1,48 @@
 {
-  "asOf": "2026-12-06T14:34:56.638Z",
+  "asOf": "2026-12-07T17:21:27.700Z",
   "market": "PL",
   "horizonDays": 7,
   "fuels": [
     {
       "fuel": "PB95",
-      "direction": "STABLE",
-      "recommendation": "NORMAL",
-      "confidence": 0.78,
-      "summary": "Cena detaliczna wzrosła, ale ropa i benzyna hurtowa ostatnio taniały; w 7 dni bardziej prawdopodobna jest stabilizacja niż dalszy skok."
+      "direction": "UP",
+      "recommendation": "FILL_UP",
+      "confidence": 0.8,
+      "summary": "Hurt Pb95 wzrósł, ceny detaliczne rosną, a limit od 8 grudnia zwiększa się o 1 gr; możliwy dalszy mały wzrost."
     },
     {
       "fuel": "DIESEL",
-      "direction": "DOWN",
-      "recommendation": "WAIT",
-      "confidence": 0.81,
-      "summary": "Diesel detaliczny spadł o 13 gr, a notowania hurtowe także zniżkują; możliwy jest dalszy niewielki spadek w ciągu tygodnia."
+      "direction": "UP",
+      "recommendation": "FILL_UP",
+      "confidence": 0.76,
+      "summary": "Diesel potaniał tydzień do tygodnia, lecz hurt lekko wzrósł i limit od 8 grudnia zwiększa się o 1 gr; możliwe odbicie."
     }
   ],
   "sources": [
     {
-      "title": "Hurtowe ceny paliw ORLEN",
-      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
-      "accessedAt": "2026-12-06T14:34:56.638Z"
-    },
-    {
-      "title": "Kursy walut — tabela A NBP, 4 grudnia 2026",
-      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
-      "accessedAt": "2026-12-06T14:34:56.638Z"
-    },
-    {
-      "title": "Ceny paliw dziś — zapaliwo.pl",
+      "title": "Ceny paliw dziś — benzyna, diesel, LPG",
       "url": "https://zapaliwo.pl/",
-      "accessedAt": "2026-12-06T14:34:56.638Z"
+      "accessedAt": "2026-12-07T17:21:27.700Z"
     },
     {
-      "title": "Maksymalna cena detaliczna paliw — Ministerstwo Energii",
-      "url": "https://dziennikustaw.gov.pl/M2026000120001.pdf",
-      "accessedAt": "2026-12-06T14:34:56.638Z"
+      "title": "Ceny paliw dzisiaj — hurt ORLEN i detal",
+      "url": "https://cenapaliwa.pl/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
     },
     {
-      "title": "Rynek paliw: benzyna stabilna, diesel może tanieć — Reflex",
-      "url": "https://isbiznes.pl/2026/12/04/reflex-ceny-benzyny-powinny-byc-stabilne-diesel-i-autogaz-moga-taniec/",
-      "accessedAt": "2026-12-06T14:34:56.638Z"
+      "title": "Ceny paliw na jutro i dziś — maksymalne CPN",
+      "url": "https://monitorpaliw.pl/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
+    },
+    {
+      "title": "Maksymalna cena detaliczna paliw 5–7 grudnia 2026",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-w-dniach-5-7-grudnia-2026-r/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
+    },
+    {
+      "title": "Archiwum kursów średnich — tabela A NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/archiwum-kursow-srednich-tabela-a/",
+      "accessedAt": "2026-12-07T17:21:27.700Z"
     }
   ]
 }
