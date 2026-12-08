@@ -1,0 +1,48 @@
+{
+  "asOf": "2026-12-08T16:57:59.249Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "UP",
+      "recommendation": "FILL_UP",
+      "confidence": 0.78,
+      "summary": "Hurtowa PB95 wzrosła, a prognoza detaliczna sięga 6,05 zł/l; większe ryzyko podwyżek przemawia za tankowaniem wcześniej."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.8,
+      "summary": "Diesel w hurcie lekko potaniał, a prognoza detaliczna wynosi 7,11–7,24 zł/l; ceny powinny pozostać blisko obecnych poziomów."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hurtowe ceny paliw ORLEN",
+      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
+      "accessedAt": "2026-12-08T16:57:59.249Z"
+    },
+    {
+      "title": "e-petrol: czy wrócimy ponad psychologiczną granicę?",
+      "url": "https://www.e-petrol.pl/notowania-komentarz-rynek-paliw/125262/e-petrol-pl-czy-wrocimy-ponad-psychologiczna-granice",
+      "accessedAt": "2026-12-08T16:57:59.249Z"
+    },
+    {
+      "title": "Średnie i prognozowane ceny detaliczne paliw w Polsce",
+      "url": "https://www.e-petrol.pl/notowania/rynek-krajowy/ceny-stacje-paliw",
+      "accessedAt": "2026-12-08T16:57:59.249Z"
+    },
+    {
+      "title": "Ceny paliw dziś – 8 grudnia 2026",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-08T16:57:59.249Z"
+    },
+    {
+      "title": "Maksymalna cena detaliczna paliw 8 grudnia 2026",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-8-grudnia-2026-r",
+      "accessedAt": "2026-12-08T16:57:59.249Z"
+    }
+  ]
+}
