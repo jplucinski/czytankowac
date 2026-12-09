@@ -1,0 +1,48 @@
+{
+  "asOf": "2026-12-09T19:12:09.637Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "STABLE",
+      "recommendation": "NORMAL",
+      "confidence": 0.84,
+      "summary": "Hurt PB95 spadł, lecz średnia detaliczna wzrosła; w najbliższym tygodniu bardziej prawdopodobna jest stabilizacja niż dalszy spadek."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.88,
+      "summary": "Hurt ON wyraźnie spadł, a detal obniżył się; możliwe są jeszcze niewielkie obniżki cen na stacjach."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hurtowe ceny paliw, ORLEN, ARAMCO, SELL, BP",
+      "url": "https://www.e-petrol.pl/notowania/rynek-krajowy/hurt",
+      "accessedAt": "2026-12-09T19:12:09.637Z"
+    },
+    {
+      "title": "Hurtowe ceny paliw ORLEN",
+      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
+      "accessedAt": "2026-12-09T19:12:09.637Z"
+    },
+    {
+      "title": "Kursy walut – tabela B NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-b/",
+      "accessedAt": "2026-12-09T19:12:09.637Z"
+    },
+    {
+      "title": "Ceny detaliczne paliw w Polsce",
+      "url": "https://www.e-petrol.pl/notowania/rynek-krajowy/ceny-stacje-paliw",
+      "accessedAt": "2026-12-09T19:12:09.637Z"
+    },
+    {
+      "title": "e-petrol.pl: coraz bliżej 6 złotych za benzynę",
+      "url": "https://www.e-petrol.pl/notowania-komentarz-rynek-paliw/125296/epetrolpl-coraz-blizej-6-zlotych-za-benzyne",
+      "accessedAt": "2026-12-09T19:12:09.637Z"
+    }
+  ]
+}

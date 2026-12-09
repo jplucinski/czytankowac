@@ -1,10 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Sygnał dla PB95 jest mieszany: hurt ORLEN spadł, choć wcześniejszy trend wspierał wzrost.",
-    "Dla DIESEL dostępny sygnał wskazuje raczej na lekki spadek niż stabilizację.",
-    "Brak wiarygodnego, pełnego sygnału na cały horyzont 7 dni; pewność 0,78–0,80 jest zawyżona."
+    "Sygnał dla PB95 jest mieszany: hurt spada, ale detal ostatnio rośnie; stabilizacja jest wiarygodna, lecz pewność 0,84 wydaje się wysoka.",
+    "Dla DIESEL dostępny sygnał potwierdza spadek hurtu i detalu, ale nie dowodzi dalszych obniżek w całym tygodniu."
   ],
-  "summary": "Prognoza jest możliwa, ale dane sugerują raczej stabilność PB95 i lekki spadek diesla.",
-  "reviewedAt": "2026-12-08T16:59:00.026Z"
+  "summary": "Kierunki są zgodne z dostępnymi danymi; prognoza pozostaje niepewna.",
+  "reviewedAt": "2026-12-09T19:13:12.041Z"
 }
