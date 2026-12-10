@@ -1,9 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Sygnał dla PB95 jest mieszany: hurt spada, ale detal ostatnio rośnie; stabilizacja jest wiarygodna, lecz pewność 0,84 wydaje się wysoka.",
-    "Dla DIESEL dostępny sygnał potwierdza spadek hurtu i detalu, ale nie dowodzi dalszych obniżek w całym tygodniu."
+    "Pb95: sygnał hurtowy jest słaby i niejednoznaczny; detal spadł tylko o 1 gr/l.",
+    "Wysokie poziomy pewności (0,83 i 0,88) nie są dobrze uzasadnione."
   ],
-  "summary": "Kierunki są zgodne z dostępnymi danymi; prognoza pozostaje niepewna.",
-  "reviewedAt": "2026-12-09T19:13:12.041Z"
+  "summary": "Kierunek spadkowy jest wiarygodny, szczególnie dla diesla, ale skala i pewność są zawyżone.",
+  "reviewedAt": "2026-12-10T21:07:26.901Z"
 }
