@@ -1,0 +1,43 @@
+{
+  "asOf": "2026-12-10T21:06:25.950Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.83,
+      "summary": "Hurtowa Pb95 spadła o około 4 gr/l, a limit detaliczny maleje; prawdopodobne są jeszcze niewielkie obniżki."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.88,
+      "summary": "Diesel w hurcie potaniał o około 7,8 gr/l, a ceny detaliczne spadają; dalsze obniżki w tygodniu są prawdopodobne."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hurtowe ceny paliw – ORLEN, Unimot, Aramco, Anwim",
+      "url": "https://ceo.com.pl/hurtowe-ceny-paliw",
+      "accessedAt": "2026-12-10T21:06:25.950Z"
+    },
+    {
+      "title": "Tabela nr 240/A/NBP/2026 – kurs EUR/PLN",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-12-10T21:06:25.950Z"
+    },
+    {
+      "title": "Maksymalna cena detaliczna paliw obowiązująca 10 grudnia 2026 r.",
+      "url": "https://www.gov.pl/web/energia/maksymalna-cena-detaliczna-paliw-obowiazujaca-10-grudnia-2026-r",
+      "accessedAt": "2026-12-10T21:06:25.950Z"
+    },
+    {
+      "title": "Ceny paliw dziś — benzyna, diesel, LPG",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-10T21:06:25.950Z"
+    }
+  ]
+}
