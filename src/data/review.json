@@ -1,9 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Pb95: sygnał hurtowy jest słaby i niejednoznaczny; detal spadł tylko o 1 gr/l.",
-    "Wysokie poziomy pewności (0,83 i 0,88) nie są dobrze uzasadnione."
+    "Brak bezpośredniej weryfikacji ropy i kursu walut; horyzont 7 dni pozostaje niepewny.",
+    "Confidence 0,80–0,86 jest wysoka względem słabości prognozy."
   ],
-  "summary": "Kierunek spadkowy jest wiarygodny, szczególnie dla diesla, ale skala i pewność są zawyżone.",
-  "reviewedAt": "2026-12-10T21:07:26.901Z"
+  "summary": "Kierunek spadkowy obu paliw potwierdza hurt i detal, ale 7 dni obarczone jest niepewnością.",
+  "reviewedAt": "2026-12-11T22:13:29.395Z"
 }
