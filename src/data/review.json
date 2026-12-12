@@ -1,9 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Brak bezpośredniej weryfikacji ropy i kursu walut; horyzont 7 dni pozostaje niepewny.",
-    "Confidence 0,80–0,86 jest wysoka względem słabości prognozy."
+    "PB95: niezależna prognoza wskazuje raczej stabilizację niż wyraźny spadek; kierunek w dół ma słabsze potwierdzenie.",
+    "Wysokie poziomy confidence są nieuzasadnione przy krótkim horyzoncie i zmiennych marżach."
   ],
-  "summary": "Kierunek spadkowy obu paliw potwierdza hurt i detal, ale 7 dni obarczone jest niepewnością.",
-  "reviewedAt": "2026-12-11T22:13:29.395Z"
+  "summary": "Sygnał spadkowy potwierdzony, mocniej dla diesla; PB95 i pewność prognozy są niejednoznaczne.",
+  "reviewedAt": "2026-12-12T20:56:20.694Z"
 }

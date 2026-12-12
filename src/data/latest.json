@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11T22:12:27.629Z",
+  "asOf": "2026-12-12T20:55:36.096Z",
   "market": "PL",
   "horizonDays": 7,
   "fuels": [
@@ -7,47 +7,37 @@
       "fuel": "PB95",
       "direction": "DOWN",
       "recommendation": "WAIT",
-      "confidence": 0.8,
-      "summary": "Hurt PB95 spadł, a ropa osłabła; ceny detaliczne mogą jeszcze lekko zniżkować w ciągu tygodnia."
+      "confidence": 0.82,
+      "summary": "Hurt Orlenu spadł o 10 gr/l w tydzień, a prognozy detaliczne wskazują dalsze obniżki; jeśli możesz, zatankuj za kilka dni."
     },
     {
       "fuel": "DIESEL",
       "direction": "DOWN",
       "recommendation": "WAIT",
       "confidence": 0.86,
-      "summary": "Diesel wyraźnie tanieje w hurcie i detalu; przy elastycznym tankowaniu warto poczekać kilka dni."
+      "summary": "Hurt diesla spadł o 40 gr/l w tydzień, a prognozy wskazują dalszy spadek cen na stacjach w najbliższych dniach."
     }
   ],
   "sources": [
     {
-      "title": "Hurtowe ceny paliw ORLEN – obowiązujące od 11.12.2026",
-      "url": "https://www.orlen.pl/pl/dla-biznesu/hurtowe-ceny-paliw?Fuel=ONE",
-      "accessedAt": "2026-12-11T22:12:27.629Z"
+      "title": "Prognoza cen paliw na przyszły tydzień — hurt ORLEN",
+      "url": "https://naglobie.pl/ceny-paliw/prognoza",
+      "accessedAt": "2026-12-12T20:55:36.096Z"
     },
     {
-      "title": "Kursy walut – tabela A NBP z 11.12.2026",
+      "title": "Kursy walut — tabela A NBP",
       "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
-      "accessedAt": "2026-12-11T22:12:27.629Z"
+      "accessedAt": "2026-12-12T20:55:36.096Z"
     },
     {
-      "title": "Ceny paliw w Polsce – 11.12.2026",
-      "url": "https://benzynamapa.pl/",
-      "accessedAt": "2026-12-11T22:12:27.629Z"
+      "title": "Prognoza cen paliw 14–20.12.2026",
+      "url": "https://radarpaliw.pl/blog/prognoza-cen-paliw-14-20-12-2026-e-petrol-analiza-radaru-i-tabela-czulosci-hurtu",
+      "accessedAt": "2026-12-12T20:55:36.096Z"
     },
     {
-      "title": "Maksymalne ceny paliw – 11.12.2026",
-      "url": "https://monitorcenpaliw.pl/ceny-maksymalne/",
-      "accessedAt": "2026-12-11T22:12:27.629Z"
-    },
-    {
-      "title": "Ceny paliw 7–13 grudnia 2026 i szacunki hurtowe",
-      "url": "https://finwire.pl/artykuly/ceny-paliw-7-13-grudnia-2026",
-      "accessedAt": "2026-12-11T22:12:27.629Z"
-    },
-    {
-      "title": "Brent poniżej 89 USD przy rosnącej podaży",
-      "url": "https://www.icis.com/explore/resources/news/2026/12/11/11245310/brent-crude-falls-below-89-barrel-on-oversupply-fears-soft-china-demand/",
-      "accessedAt": "2026-12-11T22:12:27.629Z"
+      "title": "Ceny paliw na jutro — PB95 i diesel",
+      "url": "https://cenypaliw.fyi/jutro",
+      "accessedAt": "2026-12-12T20:55:36.096Z"
     }
   ]
 }

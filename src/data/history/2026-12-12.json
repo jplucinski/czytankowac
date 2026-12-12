@@ -1,0 +1,43 @@
+{
+  "asOf": "2026-12-12T20:55:36.096Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.82,
+      "summary": "Hurt Orlenu spadł o 10 gr/l w tydzień, a prognozy detaliczne wskazują dalsze obniżki; jeśli możesz, zatankuj za kilka dni."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.86,
+      "summary": "Hurt diesla spadł o 40 gr/l w tydzień, a prognozy wskazują dalszy spadek cen na stacjach w najbliższych dniach."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prognoza cen paliw na przyszły tydzień — hurt ORLEN",
+      "url": "https://naglobie.pl/ceny-paliw/prognoza",
+      "accessedAt": "2026-12-12T20:55:36.096Z"
+    },
+    {
+      "title": "Kursy walut — tabela A NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-12-12T20:55:36.096Z"
+    },
+    {
+      "title": "Prognoza cen paliw 14–20.12.2026",
+      "url": "https://radarpaliw.pl/blog/prognoza-cen-paliw-14-20-12-2026-e-petrol-analiza-radaru-i-tabela-czulosci-hurtu",
+      "accessedAt": "2026-12-12T20:55:36.096Z"
+    },
+    {
+      "title": "Ceny paliw na jutro — PB95 i diesel",
+      "url": "https://cenypaliw.fyi/jutro",
+      "accessedAt": "2026-12-12T20:55:36.096Z"
+    }
+  ]
+}
