@@ -1,0 +1,43 @@
+{
+  "asOf": "2026-12-13T20:08:36.210Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.84,
+      "summary": "Hurtowa Pb95 spadła do ok. 5,16 zł netto, a limit detaliczny obniżał się; możliwe są dalsze małe obniżki."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.86,
+      "summary": "Hurtowy diesel spadł do ok. 6,07 zł netto, a limit detaliczny obniżył się o 30 gr tygodniowo; dalszy spadek jest możliwy."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hurtowe ceny paliw – ORLEN, Unimot, Aramco, Anwim",
+      "url": "https://ceo.com.pl/hurtowe-ceny-paliw",
+      "accessedAt": "2026-12-13T20:08:36.210Z"
+    },
+    {
+      "title": "Kursy walut – tabela A NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-12-13T20:08:36.210Z"
+    },
+    {
+      "title": "Ceny paliw dzisiaj – benzyna, diesel i LPG",
+      "url": "https://cenapaliwa.pl/",
+      "accessedAt": "2026-12-13T20:08:36.210Z"
+    },
+    {
+      "title": "Ceny paliw dziś — benzyna, diesel, LPG",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-13T20:08:36.210Z"
+    }
+  ]
+}
