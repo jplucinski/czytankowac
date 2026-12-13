@@ -1,9 +1,8 @@
 {
   "decision": "PASS",
   "issues": [
-    "PB95: niezależna prognoza wskazuje raczej stabilizację niż wyraźny spadek; kierunek w dół ma słabsze potwierdzenie.",
-    "Wysokie poziomy confidence są nieuzasadnione przy krótkim horyzoncie i zmiennych marżach."
+    "Dane wspierają bieżący trend spadkowy, ale nie potwierdzają 7-dniowej kontynuacji ani wysokiej pewności."
   ],
-  "summary": "Sygnał spadkowy potwierdzony, mocniej dla diesla; PB95 i pewność prognozy są niejednoznaczne.",
-  "reviewedAt": "2026-12-12T20:56:20.694Z"
+  "summary": "PASS: hurt Pb95 i diesla spadł, więc kierunek „w dół” i czekanie są uzasadnione.",
+  "reviewedAt": "2026-12-13T20:09:29.823Z"
 }
