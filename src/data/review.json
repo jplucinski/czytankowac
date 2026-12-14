@@ -1,8 +1,9 @@
 {
   "decision": "PASS",
   "issues": [
-    "Dane wspierają bieżący trend spadkowy, ale nie potwierdzają 7-dniowej kontynuacji ani wysokiej pewności."
+    "Sygnał obejmuje głównie 15 grudnia, nie pełne 7 dni.",
+    "Stabilny hurt nie potwierdza jednoznacznie dalszych spadków."
   ],
-  "summary": "PASS: hurt Pb95 i diesla spadł, więc kierunek „w dół” i czekanie są uzasadnione.",
-  "reviewedAt": "2026-12-13T20:09:29.823Z"
+  "summary": "Kierunek spadkowy jest zgodny z sygnałem na 15 grudnia, ale dalsze 7 dni są niepewne.",
+  "reviewedAt": "2026-12-14T23:03:25.284Z"
 }
