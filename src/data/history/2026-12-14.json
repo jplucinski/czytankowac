@@ -1,0 +1,48 @@
+{
+  "asOf": "2026-12-14T23:02:17.438Z",
+  "market": "PL",
+  "horizonDays": 7,
+  "fuels": [
+    {
+      "fuel": "PB95",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.84,
+      "summary": "Hurt pozostaje stabilny po spadkach, a limit na 15 grudnia obniża się o 2 gr; możliwe dalsze łagodne zniżki."
+    },
+    {
+      "fuel": "DIESEL",
+      "direction": "DOWN",
+      "recommendation": "WAIT",
+      "confidence": 0.86,
+      "summary": "Diesel taniał szybciej niż benzyna, hurt ustabilizował się po spadkach, a limit na 15 grudnia spada o 4 gr."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ceny hurtowe paliw — ORLEN, Anwim, BP, Unimot, Aramco",
+      "url": "https://monitorpaliw.pl/ceny-hurtowe/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
+    },
+    {
+      "title": "Ceny paliw na jutro i dziś — maksymalne CPN",
+      "url": "https://monitorpaliw.pl/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
+    },
+    {
+      "title": "Ceny paliw dziś — benzyna, diesel i LPG",
+      "url": "https://zapaliwo.pl/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
+    },
+    {
+      "title": "Ceny paliw dzisiaj — benzyna, diesel i LPG",
+      "url": "https://cenapaliwa.pl/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
+    },
+    {
+      "title": "Kursy walut — tabela A NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
+    }
+  ]
+}
