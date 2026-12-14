@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13T20:08:36.210Z",
+  "asOf": "2026-12-14T23:02:17.438Z",
   "market": "PL",
   "horizonDays": 7,
   "fuels": [
@@ -8,36 +8,41 @@
       "direction": "DOWN",
       "recommendation": "WAIT",
       "confidence": 0.84,
-      "summary": "Hurtowa Pb95 spadła do ok. 5,16 zł netto, a limit detaliczny obniżał się; możliwe są dalsze małe obniżki."
+      "summary": "Hurt pozostaje stabilny po spadkach, a limit na 15 grudnia obniża się o 2 gr; możliwe dalsze łagodne zniżki."
     },
     {
       "fuel": "DIESEL",
       "direction": "DOWN",
       "recommendation": "WAIT",
       "confidence": 0.86,
-      "summary": "Hurtowy diesel spadł do ok. 6,07 zł netto, a limit detaliczny obniżył się o 30 gr tygodniowo; dalszy spadek jest możliwy."
+      "summary": "Diesel taniał szybciej niż benzyna, hurt ustabilizował się po spadkach, a limit na 15 grudnia spada o 4 gr."
     }
   ],
   "sources": [
     {
-      "title": "Hurtowe ceny paliw – ORLEN, Unimot, Aramco, Anwim",
-      "url": "https://ceo.com.pl/hurtowe-ceny-paliw",
-      "accessedAt": "2026-12-13T20:08:36.210Z"
+      "title": "Ceny hurtowe paliw — ORLEN, Anwim, BP, Unimot, Aramco",
+      "url": "https://monitorpaliw.pl/ceny-hurtowe/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
     },
     {
-      "title": "Kursy walut – tabela A NBP",
-      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
-      "accessedAt": "2026-12-13T20:08:36.210Z"
+      "title": "Ceny paliw na jutro i dziś — maksymalne CPN",
+      "url": "https://monitorpaliw.pl/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
     },
     {
-      "title": "Ceny paliw dzisiaj – benzyna, diesel i LPG",
-      "url": "https://cenapaliwa.pl/",
-      "accessedAt": "2026-12-13T20:08:36.210Z"
-    },
-    {
-      "title": "Ceny paliw dziś — benzyna, diesel, LPG",
+      "title": "Ceny paliw dziś — benzyna, diesel i LPG",
       "url": "https://zapaliwo.pl/",
-      "accessedAt": "2026-12-13T20:08:36.210Z"
+      "accessedAt": "2026-12-14T23:02:17.438Z"
+    },
+    {
+      "title": "Ceny paliw dzisiaj — benzyna, diesel i LPG",
+      "url": "https://cenapaliwa.pl/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
+    },
+    {
+      "title": "Kursy walut — tabela A NBP",
+      "url": "https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/tabela-a/",
+      "accessedAt": "2026-12-14T23:02:17.438Z"
     }
   ]
 }
